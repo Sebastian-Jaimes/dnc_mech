@@ -1,0 +1,6 @@
+# Archivos de bloqueo de SolidWorks y Office
+~$*
+*.SLDPRT.bak
+
+.DS_Store
+Thumbs.db
